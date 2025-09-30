@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zedit Project Flow Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for better visual appeal */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .mermaid svg {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex items-center justify-center min-h-screen p-4">
+
+    <div class="w-full max-w-6xl bg-white rounded-2xl shadow-lg p-6 md:p-10 border border-gray-200">
+        <header class="text-center mb-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-900">Zedit Analytics & Development Flow</h1>
+            <p class="text-lg text-gray-600 mt-2">A visual roadmap from initial data analysis to future platform enhancements.</p>
+        </header>
+
+        <!-- Mermaid.js Infographic Container -->
+        <div class="flex justify-center items-center">
+            <pre class="mermaid w-full text-center">
+                graph TD
+                    subgraph Phase 1: Data Collection & Initial Analysis
+                        A["Log Validation & Monitoring"] --> B["Data Aggregation & Cleaning"];
+                        B --> C["Generate Initial<br/>30-Day Analytics Report"];
+                    end
+
+                    subgraph Phase 2: Recommendation Engine Development
+                        D["Component 1:<br/>Collaborative Filtering"]
+                        E["Component 2:<br/>Content-Based & Trend Engine"]
+                        F["Component 3:<br/>User Segmentation"]
+                    end
+
+                    subgraph Phase 3: Agentic AI Chatbot
+                        G["Develop Conversational<br/>AI Style Assistant"] --> H["Integrate with<br/>Recommendation Engine"];
+                        H --> I["Key Features:<br/>NLU, Interactive Dialogue, Style Advice"];
+                    end
+
+                    subgraph Phase 4: Future App & Web Enhancements
+                        J["Virtual Try-On (VTO)"]
+                        K["Social Commerce Features"]
+                        L["Personalized Style Dashboard"]
+                        M["Image-Based Search"]
+                        N["Gamification & Rewards"]
+                    end
+
+                    %% --- Define Flow ---
+                    C --"Provides Insights For"--> D;
+                    C --"Provides Insights For"--> E;
+                    C --"Provides Insights For"--> F;
+                    
+                    D --"Powers"--> G;
+                    E --"Powers"--> G;
+                    F --"Powers"--> G;
+
+                    I --"Leads To Foundation For"--> J & K & L & M & N;
+
+                    %% --- Styling ---
+                    style A fill:#e0f2fe,stroke:#0ea5e9,stroke-width:2px,color:#0c4a6e
+                    style B fill:#e0f2fe,stroke:#0ea5e9,stroke-width:2px,color:#0c4a6e
+                    style C fill:#bae6fd,stroke:#0284c7,stroke-width:3px,color:#0c4a6e,font-weight:bold
+
+                    style D fill:#dcfce7,stroke:#22c55e,stroke-width:2px,color:#14532d
+                    style E fill:#dcfce7,stroke:#22c55e,stroke-width:2px,color:#14532d
+                    style F fill:#dcfce7,stroke:#22c55e,stroke-width:2px,color:#14532d
+
+                    style G fill:#fef3c7,stroke:#f59e0b,stroke-width:2px,color:#78350f
+                    style H fill:#fef3c7,stroke:#f59e0b,stroke-width:2px,color:#78350f
+                    style I fill:#fde68a,stroke:#d97706,stroke-width:3px,color:#78350f,font-weight:bold
+
+                    style J fill:#f3e8ff,stroke:#a855f7,stroke-width:2px,color:#581c87
+                    style K fill:#f3e8ff,stroke:#a855f7,stroke-width:2px,color:#581c87
+                    style L fill:#f3e8ff,stroke:#a855f7,stroke-width:2px,color:#581c87
+                    style M fill:#f3e8ff,stroke:#a855f7,stroke-width:2px,color:#581c87
+                    style N fill:#f3e8ff,stroke:#a855f7,stroke-width:2px,color:#581c87
+            </pre>
+        </div>
+    </div>
+
+    <!-- Mermaid.js library script -->
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: true });
+    </script>
+
+</body>
+</html>
